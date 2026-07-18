@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shopping Cart</title>
+
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+<body>
+
+<div class="cart-page">
+           <h1>🛒 Shopping Cart</h1>
+           <div class="cart-item">
+        <img src="image/fors1.webp" alt="shirt">
+<div>
+       <h3>Casual Shirt</h3>
+       <p>₹999</p>
+</div>
+
+<div class="quantity">
+         <button onclick="decrease()">-</button>
+         <span id="qty">1</span>
+          <button onclick="increase()">+</button>
+</div>
+</div>
+          <h2>Total : ₹ <span id="total">999</span></h2>
+          <button class="checkout-btn" onclick="goToCheckout()">
+           Proceed To Checkout
+</button>
+</div>
+
+<script src="cart.js"></script>
+
+</body>
+</html>

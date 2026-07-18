@@ -1,0 +1,116 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>MyStyle</title>
+    <!--my css -->
+    <link rel="stylesheet" href="style.css" />
+    
+     <!--font awesome css-->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+      />
+       
+  </head>
+  <body>
+    <!-- frist ceart navbar-->
+    <nav class="navbar"> 
+      <div class="logo">
+      <h2>MyStyle</h2>
+      </div>
+      
+       <ul class="menu">
+          <li><a href="#">Men</a></li>
+          <li><a href="#">Women</a></li>
+          <li><a href="#">Kids</a></li>
+          <li><a href="#">Beauty</a></li>
+          <li><a href="#">offers</a></li>
+       </ul>
+
+       <div class="search">
+         <input type="text" id="search"  placeholder="search Products..." onkeyup="searchProduct()">
+      </div>
+
+      <div class="icons">
+         <i class="fa-regular fa-user"></i>
+
+         <i class="fa-regular fa-heart"></i>
+          <div class="cart">
+          <i class="fa-solid fa-cart-shopping"></i>
+          <span id="count">0</span>
+          </div>
+        
+      </div>
+</nav>
+      
+       
+</div>
+<!--header-->
+<section class="hero">
+  <div class="hero-text">
+    <h1> Upgrade Your Fashion </h1>
+    <p> Discover the latest collection with exciting offers.</p>
+    <button onclick="changeShirt()" >shop Now</button>
+  </div>
+   <div class="hero-image">
+    <img id="shirtImage"  src="image/shirt4.webp" alt="">
+    </div>
+     </section>
+    <section class="products">
+
+    <h2>Trending Products</h2>
+
+    <div class="product-container">
+         <div class="product-card">
+            <span class="offer">30% OFF</span>
+            <img src="image/cass1.webp">
+            <h3>Casual Shirt</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <h4>₹999</h4>
+            <button onclick="addToCart('Casual Shirt',999,'image/cass1.webp')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <span class="offer">25% OFF</span>
+            <img src="image/dems1.webp">
+            <h3>Denim Shirt</h3>
+            <p>⭐⭐⭐⭐☆</p>
+            <h4>₹1199</h4>
+            <button onclick="addToCart('Demin Shirt',1199,'image/dems1.webp')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <span class="offer">40% OFF</span>
+            <img src="image/fors1.webp">
+            <h3>Formal Shirt</h3>
+            <p>⭐⭐⭐⭐⭐</p>
+            <h4>₹899</h4>
+            <button onclick="addToCart('Formal Shirt',899,'image/fors1.webp')">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+            <span class="offer">20% OFF</span>
+            <img src="image/prints1.webp">
+            <h3>Printed Shirt</h3>
+            <p>⭐⭐⭐⭐☆</p>
+            <h4>₹1099</h4>
+            <button onclick="addToCart('Printed Shirt',1099,'image/prints1.webp')">Add to Cart</button>
+        </div>
+    </div>
+</section>
+<footer>
+
+<h2>MyStyle</h2>
+<p>© 2026 MyStyle. All Rights Reserved.</p>
+<div>
+<i class="fa-brands fa-facebook"></i>
+<i class="fa-brands fa-instagram"></i>
+<i class="fa-brands fa-twitter"></i>
+</div>
+</footer>
+  
+ <script src="index.js"></script> 
+  </body>
+</html>

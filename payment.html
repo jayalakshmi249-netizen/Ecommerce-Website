@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <title>Payment</title>
+     <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+     <div class="payment-box">
+     <h1>Payment</h1>
+
+<label><input type="radio" name="payment" value="cod">Cash on Delivery<br><br></label>
+<label><input type="radio" name="payment" value="upi">UPI<br><br></label>
+<label><input type="radio" name="payment" value="Card">Credit / Debit Card<br><br></label>
+<label><input type="radio" name="payment" value="netbanking">Net Banking<br><br></label>
+
+<h2>Total : ₹<span id="paymentTotal">0</span></h2>
+      <button  class="place-order-btn" onclick="payNow()">
+       Pay Now</button>
+
+</div>
+      <script src="payment.js"></script>
+</body>
+</html>

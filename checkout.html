@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <title>Checkout</title>
+      <link rel="stylesheet" href="style.css">
+</head>
+<body>
+      <div class="checkout-container">
+      <h1>Checkout</h1>
+      <form id="checkoutFrom" onsubmit="placeOrder(event)">
+         <input type="text" id="name" placeholder="Full Name" required>
+         <input type="email" id="email" placeholder="Email" required>
+         <input type="text" id="Phone"   placeholder="Phone Number" required>
+         <textarea id="Address" placeholder="Delivery Address"></textarea>
+     <h2>Order Summary</h2>
+        <div class="summary">
+        <h3 id="checkoutName"></h3>
+        <p>₹<span id="checkoutPrice"></span></p>
+</div>
+<hr>
+    <h3>Total : ₹<span id="totalPrice"></span></h3>
+          <button type="submit"class="checkout-btn">
+           Continue to Payment
+           </button>
+</form>
+</div>
+        <script src="checkout.js"></script>
+</body>
+</html>
